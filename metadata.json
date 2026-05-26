@@ -1,0 +1,10 @@
+{
+  "name": "Remix: Paubéll Assistant",
+  "description": "Tu asistente de productividad inteligente, cálida y motivadora para organizar tu vida y bienestar.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
